@@ -273,23 +273,23 @@
                 <div class="product-left">
                     <img src="180.jpeg" class="product-image" onclick="event.stopPropagation(); openZoom('180.jpeg')">
                     <div class="product-info">
-                        <h3>Tissot PRX</h3>
+                        <h3>Tissot PRX 1</h3>
                         <p class="price">180 DH</p>
                         <p class="free-delivery">Livraison Gratuite</p>
                     </div>
                 </div>
-                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Tissot PRX')">Acheter</button>
+                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Tissot PRX 1', '180.jpeg')">Acheter</button>
             </div>
             <div class="product-item">
                 <div class="product-left">
                     <img src="181.jpeg" class="product-image" onclick="event.stopPropagation(); openZoom('181.jpeg')">
                     <div class="product-info">
-                        <h3>Tissot PRX</h3>
+                        <h3>Tissot PRX 2</h3>
                         <p class="price">180 DH</p>
                         <p class="free-delivery">Livraison Gratuite</p>
                     </div>
                 </div>
-                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Tissot PRX')">Acheter</button>
+                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Tissot PRX 2', '181.jpeg')">Acheter</button>
             </div>
         </section>
         
@@ -300,45 +300,45 @@
                 <div class="product-left">
                     <img src="190.jpeg" class="product-image" onclick="event.stopPropagation(); openZoom('190.jpeg')">
                     <div class="product-info">
-                        <h3>Rolex Submariner</h3>
+                        <h3>Rolex Submariner 1</h3>
                         <p class="price">190 DH</p>
                         <p class="free-delivery">Livraison Gratuite</p>
                     </div>
                 </div>
-                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Rolex Submariner')">Acheter</button>
+                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Rolex Submariner 1', '190.jpeg')">Acheter</button>
             </div>
             <div class="product-item">
                 <div class="product-left">
                     <img src="191.jpeg" class="product-image" onclick="event.stopPropagation(); openZoom('191.jpeg')">
                     <div class="product-info">
-                        <h3>Rolex Submariner</h3>
+                        <h3>Rolex Submariner 2</h3>
                         <p class="price">190 DH</p>
                         <p class="free-delivery">Livraison Gratuite</p>
                     </div>
                 </div>
-                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Rolex Submariner')">Acheter</button>
+                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Rolex Submariner 2', '191.jpeg')">Acheter</button>
             </div>
             <div class="product-item">
                 <div class="product-left">
                     <img src="182.jpeg" class="product-image" onclick="event.stopPropagation(); openZoom('182.jpeg')">
                     <div class="product-info">
-                        <h3>Rolex Submariner</h3>
+                        <h3>Rolex Submariner 3</h3>
                         <p class="price">180 DH</p>
                         <p class="free-delivery">Livraison Gratuite</p>
                     </div>
                 </div>
-                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Rolex Submariner')">Acheter</button>
+                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Rolex Submariner 3', '182.jpeg')">Acheter</button>
             </div>
             <div class="product-item">
                 <div class="product-left">
                     <img src="6.jpeg" class="product-image" onclick="event.stopPropagation(); openZoom('6.jpeg')">
                     <div class="product-info">
-                        <h3>Rolex Submariner</h3>
+                        <h3>Rolex Submariner 4</h3>
                         <p class="price">180 DH</p>
                         <p class="free-delivery">Livraison Gratuite</p>
                     </div>
                 </div>
-                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Rolex Submariner')">Acheter</button>
+                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Rolex Submariner 4', '6.jpeg')">Acheter</button>
             </div>
         </section>
 
@@ -348,23 +348,23 @@
                 <div class="product-left">
                     <img src="186.jpeg" class="product-image" onclick="event.stopPropagation(); openZoom('186.jpeg')">
                     <div class="product-info">
-                        <h3>Patek Nautilus</h3>
+                        <h3>Patek Nautilus 1</h3>
                         <p class="price">185 DH</p>
                         <p class="free-delivery">Livraison Gratuite</p>
                     </div>
                 </div>
-                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Patek Nautilus')">Acheter</button>
+                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Patek Nautilus 1', '186.jpeg')">Acheter</button>
             </div>
              <div class="product-item">
                 <div class="product-left">
                     <img src="185.jpeg" class="product-image" onclick="event.stopPropagation(); openZoom('185.jpeg')">
                     <div class="product-info">
-                        <h3>Patek Nautilus</h3>
+                        <h3>Patek Nautilus 2</h3>
                         <p class="price">185 DH</p>
                         <p class="free-delivery">Livraison Gratuite</p>
                     </div>
                 </div>
-                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Patek Nautilus')">Acheter</button>
+                <button class="buy-button" onclick="event.stopPropagation(); openOrder('Patek Nautilus 2', '185.jpeg')">Acheter</button>
             </div>
         </section>
 
@@ -398,6 +398,7 @@
 
     <script>
         let currentProduct = "";
+        let currentProductImage = ""; // Variable to store image source
 
         function showSection(id) {
             document.querySelectorAll('.content-section').forEach(s => s.classList.remove('active'));
@@ -405,8 +406,10 @@
             window.scrollTo(0,0);
         }
 
-        function openOrder(productName) {
+        // Updated function to accept image source
+        function openOrder(productName, imageSrc) {
             currentProduct = productName;
+            currentProductImage = imageSrc; // Store image source
             document.getElementById('selectedProduct').innerText = productName;
             document.getElementById('orderModal').style.display = 'flex';
         }
@@ -419,7 +422,9 @@
             const name = document.getElementById('userName').value;
             const address = document.getElementById('userAddress').value;
             if(!name || !address) { alert("Remplissez vos infos svp"); return; }
-            const msg = `Bonjour SWIDI WATCHES,\n\nJe souhaite commander :\n- Modèle: ${currentProduct}\n- Nom: ${name}\n- Adresse: ${address}\n- Prix: 156 DH`;
+            
+            // Construct the message with image details
+            const msg = `Bonjour SWIDI WATCHES,\n\nJe souhaite commander :\n- Modèle: ${currentProduct}\n- Image: ${currentProductImage}\n- Nom: ${name}\n- Adresse: ${address}\n\nMerci!`;
             window.open(`https://wa.me/+212615339616?text=${encodeURIComponent(msg)}`, '_blank');
             closeOrder();
         }
