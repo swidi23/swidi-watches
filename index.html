@@ -424,7 +424,7 @@
             if(!name || !address) { alert("Remplissez vos infos svp"); return; }
             
             // Construct the message with image details
-            const msg = `Bonjour SWIDI WATCHES,\n\nJe souhaite commander :\n- Modèle: ${currentProduct}\n- Image: ${currentProductImage}\n- Nom: ${name}\n- Adresse: ${address}\n\nMerci!`;
+            const msg = `Bonjour SWIDI WATCHES,\n\nJe souhaite commander :\n- Modèle: ${currentProduct}\n- Nom: ${name}\n- Adresse: ${address}\n\nMerci!`;
             window.open(`https://wa.me/+212615339616?text=${encodeURIComponent(msg)}`, '_blank');
             closeOrder();
         }
